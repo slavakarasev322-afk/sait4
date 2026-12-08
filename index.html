@@ -1,4 +1,4 @@
-<!doctype html>
+  <!doctype html>
 <html lang="ru">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -19,9 +19,52 @@
 <main id="top">
 <section class="hero wrap"><div class="hero-copy"><p class="eyebrow"><i></i> НАЙТ-СИТИ // 2077</p><h1>ДЖОННИ<br>СИЛЬВЕРХЕНД</h1><p class="tagline">ЧЕЛОВЕК. МИФ. РОКЕРБОЙ.</p><p class="intro">Город помнит тех, кто не боялся бросить вызов системе.</p><a class="btn" href="#biography">УЗНАТЬ ЛЕГЕНДУ <b>↘</b></a></div>
 <div class="hero-portrait"><img src="https://www.cyberpunk.net/build/images/cyberpunk/character/character-johnny%401x-3a4afbd5.png" alt="Официальный промо-арт Джонни Сильверхенда из Cyberpunk 2077"><span class="portrait-label">АРХИВ // ОБЪЕКТ 001</span><span class="portrait-stamp">ROCKERBOY<br>FOREVER</span></div><div class="hero-index">01 — ЛЕГЕНДА НАЙТ-СИТИ</div></section>
-<section class="wrap section" id="biography"><p class="kicker">02 / ДОСЬЕ</p><h2>ЖИЗНЬ ПРОТИВ <em>СИСТЕМЫ</em></h2><p class="lead">Рокербой, ветеран и символ сопротивления корпорациям. Джонни Сильверхенд превратил музыку в оружие, а собственную жизнь — в манифест свободы.</p>
-<div class="bio-grid"><div class="bio-card"><strong>1988 — 2023</strong><p>Роберт Джон Линдер, известный как Джонни Сильверхенд, родился в 1988 году. Он прошёл через войну, стал голосом группы «Самурай» и превратился в одного из самых известных противников корпораций. В 2023 году его физическая жизнь оборвалась, но цифровая копия личности пережила его.</p><small>// ЛИЧНОЕ ДЕЛО</small></div></div></section>
+  <section class="wrap section" id="biography">
+    <p class="kicker">02 / ДОСЬЕ</p><h2>ЖИЗНЬ ПРОТИВ <em>СИСТЕМЫ</em></h2>
+    <p class="lead">Рокербой, ветеран и символ сопротивления корпорациям. Джонни Сильверхенд превратил музыку в оружие, а собственную жизнь — в манифест свободы.</p>
+    
+    <!-- Возвращаем сетку из двух колонок -->
+    <div class="bio-grid">
+      
+      <!-- Стильная SVG-графика: неоновый силуэт -->
+      <div style="border: 1px solid var(--cyan); background: #111923; display: flex; align-items: center; justify-content: center; overflow: hidden; min-height: 260px;">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" style="width:100%; height:100%; object-fit:cover;">
+          <defs>
+            <linearGradient id="neon" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#00e5ff" />
+              <stop offset="100%" stop-color="#ff2a6d" />
+            </linearGradient>
+            <filter id="glow">
+              <feGaussianBlur stdDeviation="6" result="coloredBlur"/>
+              <feMerge>
+                <feMergeNode in="coloredBlur"/>
+                <feMergeNode in="SourceGraphic"/>
+              </feMerge>
+            </filter>
+          </defs>
+          <rect width="500" height="500" fill="#090b10" />
+          <!-- Сетка на фоне -->
+          <path d="M 0 100 L 500 100 M 0 200 L 500 200 M 0 300 L 500 300 M 0 400 L 500 400 M 100 0 L 100 500 M 200 0 L 200 500 M 300 0 L 300 500 M 400 0 L 400 500" stroke="#1c2431" stroke-width="1" />
+          <!-- Силуэт -->
+          <path d="M 250 120 C 290 120 310 160 310 200 C 310 240 280 260 280 260 L 320 320 L 350 500 L 150 500 L 180 320 L 220 260 C 220 260 190 240 190 200 C 190 160 210 120 250 120 Z" fill="none" stroke="url(#neon)" stroke-width="8" filter="url(#glow)"/>
+          <!-- Кибернетическая рука -->
+          <path d="M 310 320 L 380 400 L 360 420 L 350 400" fill="none" stroke="#fcee0a" stroke-width="6" filter="url(#glow)"/>
+          <!-- Очки -->
+          <rect x="215" y="180" width="30" height="15" fill="#00e5ff" filter="url(#glow)"/>
+          <rect x="255" y="180" width="30" height="15" fill="#00e5ff" filter="url(#glow)"/>
+          <!-- Текст -->
+          <text x="250" y="460" font-family="Orbitron, sans-serif" font-size="24" font-weight="bold" fill="#fcee0a" text-anchor="middle" letter-spacing="2">СИЛЬВЕРХЕНД</text>
+        </svg>
+      </div>
 
+      <div class="bio-card">
+        <strong>1988 — 2023</strong>
+        <p>Роберт Джон Линдер, известный как Джонни Сильверхенд, родился в 1988 году. Он прошёл через войну, стал голосом группы «Самурай» и превратился в одного из самых известных противников корпораций. В 2023 году его физическая жизнь оборвалась, но цифровая копия личности пережила его.</p>
+        <small>// ЛИЧНОЕ ДЕЛО</small>
+      </div>
+      
+    </div>
+  </section>
 <section class="wrap section lore-section" id="story"><p class="kicker">03 / ХРОНИКА БУНТАРЯ</p><h2>КАК РОЖДАЕТСЯ <em>ЛЕГЕНДА</em></h2>
 <p class="lead">За металлической рукой и сценическим образом скрывается человек, чья жизнь была связана с войной, музыкой, любовью и одержимостью идеей свободы.</p>
 <div class="lore-grid">
